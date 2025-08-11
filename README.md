@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Brian 👋
 
-<!--
-**brianridder/brianridder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at UCSB with a passion for building software that solves real problems. Currently improving my skills in full-stack development, algorithms, and cloud deployment.
 
-Here are some ideas to get you started:
+## 🛠 Skills & Tools
+- Languages: Python, Java, C++
+- Frameworks: React, Node.js
+- Tools: Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Current Goals
+- Build 2–3 portfolio projects by the end of this year
+- Improve algorithm problem-solving through LeetCode
+
+## 📫 How to reach me
+[LinkedIn](https://www.linkedin.com/in/brian-ridder-a02143257/) | [Email](brianjridder@gmail.com)
