@@ -12,4 +12,4 @@ I'm a Computer Science student at UCSB with a passion for building software that
 - Improve algorithm problem-solving through LeetCode
 
 ## 📫 How to reach me
-[LinkedIn](https://www.linkedin.com/in/brian-ridder-a02143257/) | [Email](brianjridder@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/brian-ridder-a02143257/) | Email:brianjridder@gmail.com
